@@ -1,0 +1,19 @@
+# Text Editor Bullshit
+## Vim
+*.swp
+## VS Code
+settings.json
+.vscode
+
+# Latex Bullshit
+*/build
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Python
+.DS_Store

@@ -1,0 +1,108 @@
+% =========================
+% Course Notes Template
+% main.tex
+% =========================
+\documentclass[11pt]{article}
+
+% ----- Page layout -----
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\setstretch{1.08}
+
+% ----- Fonts (good default) -----
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% ----- Math -----
+\usepackage{amsmath, amssymb, amsthm, mathtools}
+\usepackage{bm} % bold math symbols
+
+% ----- Figures / tables -----
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs}
+
+% Put images in a folder named "figures/"
+\graphicspath{{figures/}}
+
+% ----- Colors, links, and references -----
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage[nameinlink, capitalize]{cleveref}
+
+% ----- Lists -----
+\usepackage{enumitem}
+\setlist[itemize]{topsep=4pt, itemsep=2pt}
+\setlist[enumerate]{topsep=4pt, itemsep=2pt}
+
+% ----- Code blocks (optional) -----
+\usepackage{listings}
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  numbers=left,
+  numberstyle=\tiny,
+  xleftmargin=2em,
+  framexleftmargin=1.5em
+}
+
+% ----- Pseudo Code -----
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\algnewcommand{\Input}{\State \textbf{Input:}}
+\algnewcommand{\Output}{\State \textbf{Output:}}
+
+% ----- Theorem-like environments -----
+\usepackage{cancel}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{example}{Example}[section]
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}{Lemma}[section]
+
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}[section]
+
+% ----- Handy macros (edit as you like) -----
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\grad}{\nabla}
+\newcommand{\divg}{\nabla\cdot}
+\newcommand{\curl}{\nabla\times}
+
+% ----- Title info -----
+\title{\textbf{Fluids II: Potential Flow}}
+\author{Leonid Scott}
+\date{Feburary 9th}
+
+\begin{document}
+
+\maketitle
+
+% =========================
+\section{Definition of Potential Flow}
+Potential flow has the following assumptions:
+\begin{itemize}
+  \item \textbf{2D:} $\frac{\partial ()}{\partial z} = 0$
+  \item \textbf{Incompressible:} $\rho = const, \quad \nabla \cdot \vec{U} = 0$
+  \item \textbf{Inviscid:} $\mu = 0$
+  \item \textbf{Steady:} $\frac{D()}{Dt} = 0$
+  \item \textbf{Irrotational:} $\nabla \bigtimes \vec{U} = 0$
+\end{itemize}
+
+\noindent
+We define a velocity potential function: $\vec{U} = \nabla \phi$.
+
+\noindent
+Because the flow is incompressible ($\nabla \cdot \vec{U} = 0$), $\nabla \cdot \nabla \phi = 0 \equiv \nabla^2 \phi = 0$ satisifies laplace's equation.
+
+\vspace{0.5em}
+\noindent
+To get a pressure expression for potential flow, we use bernoulli's equation.
+
+\end{document}
+
